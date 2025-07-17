@@ -6,7 +6,7 @@
 
 
 <h2 data-start="446" data-end="461">🌿 Branch 전략</h2>
-<img width="1050" height="536" alt="스크린샷 2025-07-17 오전 11 32 21" src="https://github.com/user-attachments/assets/65d3fdfe-c481-4c5e-acde-76fa88384fee" />
+<img width="70" alt="스크린샷 2025-07-17 오전 11 32 21" src="https://github.com/user-attachments/assets/65d3fdfe-c481-4c5e-acde-76fa88384fee" />
 
 ### 브랜치 규칙
 - main: 릴리즈된 배포 코드
